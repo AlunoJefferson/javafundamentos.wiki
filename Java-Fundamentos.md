@@ -8,6 +8,12 @@
 
 **else** executa um bloco de código alternativo caso o teste if seja falso
 
+**float** um número de ponto flutuante de 32 bits (signed)
 
+**goto**: não implementada na linguagem Java por ser considerada prejudicial
+
+**if**: usado para realizar um teste lógico de verdadeiro o falso
+
+**long**: um inteiro de 64 bits (signed)
 
 
